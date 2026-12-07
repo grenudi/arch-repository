@@ -19,3 +19,30 @@ title = "[grenudi] packages"
 package = "osctrl"
 project = "grenudi/osctrl-arch"
 release = "latest"
+
+# The five servers rust-ide-one starts that Arch has no package for (grenudi/rust-ide-one, packaging/arch/NAME): one
+# release per piece, tag NAME-vPKGVER-PKGREL, so each is taken at its tag; a new version moves its tag here.
+[[take]]
+package = "nil"
+project = "grenudi/rust-ide-one"
+release = "nil-v2026.07.23-1"
+
+[[take]]
+package = "dts-lsp"
+project = "grenudi/rust-ide-one"
+release = "dts-lsp-v0.1.7-1"
+
+[[take]]
+package = "kconfig-lsp"
+project = "grenudi/rust-ide-one"
+release = "kconfig-lsp-v0.4.0-1"
+
+[[take]]
+package = "checkmake"
+project = "grenudi/rust-ide-one"
+release = "checkmake-v0.3.2-1"
+
+[[take]]
+package = "mcp-language-server"
+project = "grenudi/rust-ide-one"
+release = "mcp-language-server-v0.1.1-1"

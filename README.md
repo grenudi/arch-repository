@@ -33,6 +33,11 @@ their names; no package here has a name core or extra has.
 | Package | Built and tested by | Release taken |
 |---|---|---|
 | osctrl | [grenudi/osctrl-arch](https://github.com/grenudi/osctrl-arch) | the newest |
+| nil | [grenudi/rust-ide-one](https://github.com/grenudi/rust-ide-one) (packaging/arch/nil) | nil-v2026.07.23-1 |
+| dts-lsp | [grenudi/rust-ide-one](https://github.com/grenudi/rust-ide-one) (packaging/arch/dts-lsp) | dts-lsp-v0.1.7-1 |
+| kconfig-lsp | [grenudi/rust-ide-one](https://github.com/grenudi/rust-ide-one) (packaging/arch/kconfig-lsp) | kconfig-lsp-v0.4.0-1 |
+| checkmake | [grenudi/rust-ide-one](https://github.com/grenudi/rust-ide-one) (packaging/arch/checkmake) | checkmake-v0.3.2-1 |
+| mcp-language-server | [grenudi/rust-ide-one](https://github.com/grenudi/rust-ide-one) (packaging/arch/mcp-language-server), with the fixes rust-ide-one needs | mcp-language-server-v0.1.1-1 |
 
 The page at https://grenudi.github.io/arch-repository/ lists the versions it serves now.
 
