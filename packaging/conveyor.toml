@@ -45,4 +45,4 @@ release = "checkmake-v0.3.2-1"
 [[take]]
 package = "mcp-language-server"
 project = "grenudi/rust-ide-one"
-release = "mcp-language-server-v0.1.1-1"
+release = "mcp-language-server-v0.1.1-2"
