@@ -33,11 +33,12 @@ their names; no package here has a name core or extra has.
 | Package | Built and tested by | Release taken |
 |---|---|---|
 | osctrl | [grenudi/osctrl-arch](https://github.com/grenudi/osctrl-arch) | the newest |
-| nil | [grenudi/rust-ide-one](https://github.com/grenudi/rust-ide-one) (packaging/arch/nil) | nil-v2026.07.23-1 |
-| dts-lsp | [grenudi/rust-ide-one](https://github.com/grenudi/rust-ide-one) (packaging/arch/dts-lsp) | dts-lsp-v0.1.7-1 |
-| kconfig-lsp | [grenudi/rust-ide-one](https://github.com/grenudi/rust-ide-one) (packaging/arch/kconfig-lsp) | kconfig-lsp-v0.4.0-1 |
-| checkmake | [grenudi/rust-ide-one](https://github.com/grenudi/rust-ide-one) (packaging/arch/checkmake) | checkmake-v0.3.2-1 |
-| mcp-language-server | [grenudi/rust-ide-one](https://github.com/grenudi/rust-ide-one) (packaging/arch/mcp-language-server), with the fixes rust-ide-one needs | mcp-language-server-v0.1.1-2 |
+| nil | [grenudi/rust-ide-one](https://github.com/grenudi/rust-ide-one) (packaging/arch/nil) | the newest nil-v* |
+| dts-lsp | [grenudi/rust-ide-one](https://github.com/grenudi/rust-ide-one) (packaging/arch/dts-lsp) | the newest dts-lsp-v* |
+| kconfig-lsp | [grenudi/rust-ide-one](https://github.com/grenudi/rust-ide-one) (packaging/arch/kconfig-lsp) | the newest kconfig-lsp-v* |
+| checkmake | [grenudi/rust-ide-one](https://github.com/grenudi/rust-ide-one) (packaging/arch/checkmake) | the newest checkmake-v* |
+| mcp-language-server | [grenudi/rust-ide-one](https://github.com/grenudi/rust-ide-one) (packaging/arch/mcp-language-server), with the fixes rust-ide-one needs | the newest mcp-language-server-v* |
+| rust-ide-one | [grenudi/rust-ide-one](https://github.com/grenudi/rust-ide-one) (packaging/arch), the IDE itself, on the five above and Arch's zed and rust-analyzer | the newest v* |
 
 The page at https://grenudi.github.io/arch-repository/ lists the versions it serves now.
 
@@ -60,7 +61,7 @@ sudo pacman-key --delete B56544700E568C00613D8C329ACDD0882B1B1821
 1. The project releases it with the conveyor's `arch-release.yml` (its packages and
    `arch-packages.sha256` attached to each release).
 2. A pull request here adds a `[[take]]` to `packaging/conveyor.toml`: the package, the project
-   and the release (`latest` or a tag). Its name must not be one that core or extra has.
+   and the release (`latest`, a tag, or a tag pattern such as `nil-v*`). Its name must not be one that core or extra has.
 
 The repository runs every six hours, on a change to the declaration or this README, and by hand
 (`gh workflow run repos.yml -R grenudi/arch-repository`). A package whose release cannot be taken
