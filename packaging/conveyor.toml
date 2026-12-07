@@ -1,0 +1,21 @@
+# What arch-repository serves: read by the package conveyor
+# (https://github.com/linux-package-distribution-oco/conveyor, arch-repository.yml). Each project builds
+# and tests its own packages and attaches them, unsigned, to its release (arch-release.yml); this
+# repository takes the ones listed below, checks them, signs them with its one key and serves them.
+[repository]
+name = "grenudi"   # the pacman section and its database: apart from every package name
+fingerprint = "9D20247C632A47A6AEEA6753C388B6405FCCD5BE"
+key = "packaging/repo/arch-repository-repo.asc"
+title = "[grenudi] packages"
+
+# One [[take]] per package: its name, the project that releases it, and which release ("latest", the
+# newest, or a tag). A name core or extra has is refused.
+# [[take]]
+# package = "NAME"
+# project = "OWNER/REPOSITORY"
+# release = "latest"
+
+[[take]]
+package = "osctrl"
+project = "grenudi/osctrl-arch"
+release = "latest"
