@@ -39,6 +39,8 @@ their names; no package here has a name core or extra has.
 | checkmake | [grenudi/rust-ide-one](https://github.com/grenudi/rust-ide-one) (packaging/arch/checkmake) | the newest checkmake-v* |
 | mcp-language-server | [grenudi/rust-ide-one](https://github.com/grenudi/rust-ide-one) (packaging/arch/mcp-language-server), with the fixes rust-ide-one needs | the newest mcp-language-server-v* |
 | rust-ide-one | [grenudi/rust-ide-one](https://github.com/grenudi/rust-ide-one) (packaging/arch), the IDE itself, on the five above and Arch's zed and rust-analyzer | the newest v* |
+| qlot | [grenudi/lem-arch](https://github.com/grenudi/lem-arch) (packaging/arch/qlot), the Lisp library manager Lem's build needs | the newest qlot-v* |
+| lem | [grenudi/lem-arch](https://github.com/grenudi/lem-arch) (packaging/arch/lem), the Common Lisp editor and IDE: `lem` (window) and `lem-ncurses` (terminal) | the newest lem-v* |
 
 The page at https://grenudi.github.io/arch-repository/ lists the versions it serves now.
 

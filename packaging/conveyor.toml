@@ -54,3 +54,13 @@ release = "mcp-language-server-v*"
 package = "rust-ide-one"
 project = "grenudi/rust-ide-one"
 release = "v*"
+
+[[take]]
+package = "qlot"
+project = "grenudi/lem-arch"
+release = "qlot-v*"
+
+[[take]]
+package = "lem"
+project = "grenudi/lem-arch"
+release = "lem-v*"
