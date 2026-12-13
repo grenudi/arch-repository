@@ -64,3 +64,20 @@ release = "qlot-v*"
 package = "lem"
 project = "grenudi/lem-arch"
 release = "lem-v*"
+
+# Sound and games first on a loaded CPU (grenudi/low-latency-arch, packaging/arch/NAME): one release per package,
+# tag NAME-vPKGVER-PKGREL, each taken by its pattern.
+[[take]]
+package = "pipewire-low-latency"
+project = "grenudi/low-latency-arch"
+release = "pipewire-low-latency-v*"
+
+[[take]]
+package = "proton-wine-low-latency"
+project = "grenudi/low-latency-arch"
+release = "proton-wine-low-latency-v*"
+
+[[take]]
+package = "scx-lavd-gaming"
+project = "grenudi/low-latency-arch"
+release = "scx-lavd-gaming-v*"
