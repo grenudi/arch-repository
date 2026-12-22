@@ -24,7 +24,7 @@ printf '\n[grenudi]\nServer = https://grenudi.github.io/arch-repository/$arch\nS
 sudo pacman -Sy
 ```
 
-Then install any of its packages, for example `sudo pacman -S osctrl`. `pacman -Syu` updates them
+Then install any of its packages, for example `sudo pacman -S lem`. `pacman -Syu` updates them
 with the rest of the system. The section goes last in pacman.conf, so Arch's own repositories keep
 their names; no package here has a name core or extra has.
 
@@ -32,7 +32,6 @@ their names; no package here has a name core or extra has.
 
 | Package | Built and tested by | Release taken |
 |---|---|---|
-| osctrl | [grenudi/osctrl-arch](https://github.com/grenudi/osctrl-arch) | the newest |
 | nil | [grenudi/rust-ide-one](https://github.com/grenudi/rust-ide-one) (packaging/arch/nil) | the newest nil-v* |
 | dts-lsp | [grenudi/rust-ide-one](https://github.com/grenudi/rust-ide-one) (packaging/arch/dts-lsp) | the newest dts-lsp-v* |
 | kconfig-lsp | [grenudi/rust-ide-one](https://github.com/grenudi/rust-ide-one) (packaging/arch/kconfig-lsp) | the newest kconfig-lsp-v* |
@@ -47,18 +46,18 @@ their names; no package here has a name core or extra has.
 
 The page at https://grenudi.github.io/arch-repository/ lists the versions it serves now.
 
-## Moving from [osctrl] (grenudi/osctrl-arch's own repository)
+## osctrl moved to osctrl's own repository
 
-The package is the same. Only where it comes from changes, and that repository keeps serving until
-it is retired:
+osctrl is no longer served here. osctrl now publishes its own signed Arch repository, `[osctrl]` at
+https://packages.osctrl.net/arch/, built with each osctrl release. grenudi/osctrl-arch, which built
+the osctrl this repository served until 0.7.1-2, is archived.
+
+An osctrl installed from `[grenudi]` stays installed, but gets no more updates from here. To move it,
+add `[osctrl]` with the lines on https://packages.osctrl.net/arch/, then:
 
 ```sh
-# 1. add [grenudi], as above
-# 2. take the [osctrl] section (two or three lines) out of /etc/pacman.conf
-sudo pacman -Sy osctrl          # reinstalls it from [grenudi]
-pacman -Si osctrl | grep '^Repository'   # Repository : grenudi
-# 3. optional: stop trusting the old key
-sudo pacman-key --delete B56544700E568C00613D8C329ACDD0882B1B1821
+sudo pacman -Syu osctrl
+pacman -Si osctrl | grep '^Repository'   # Repository : osctrl
 ```
 
 ## Add a package

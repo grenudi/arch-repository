@@ -15,11 +15,6 @@ title = "[grenudi] packages"
 # project = "OWNER/REPOSITORY"
 # release = "latest"
 
-[[take]]
-package = "osctrl"
-project = "grenudi/osctrl-arch"
-release = "latest"
-
 # The five servers rust-ide-one starts that Arch has no package for (grenudi/rust-ide-one, packaging/arch/NAME): one
 # release per piece, tag NAME-vPKGVER-PKGREL, each taken by its pattern NAME-v* (conveyor v1.8.0), so a new version
 # needs no change here.
