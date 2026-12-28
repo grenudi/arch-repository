@@ -76,3 +76,10 @@ release = "proton-wine-low-latency-v*"
 package = "scx-lavd-gaming"
 project = "grenudi/low-latency-arch"
 release = "scx-lavd-gaming-v*"
+
+# One system setting per package (grenudi/system-settings-arch, packaging/arch/NAME): one release per package, tag
+# NAME-vPKGVER-PKGREL, each taken by its pattern.
+[[take]]
+package = "btrfs-dynamic-reclaim"
+project = "grenudi/system-settings-arch"
+release = "btrfs-dynamic-reclaim-v*"
