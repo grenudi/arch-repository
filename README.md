@@ -44,6 +44,7 @@ their names; no package here has a name core or extra has.
 | proton-wine-low-latency | [grenudi/low-latency-arch](https://github.com/grenudi/low-latency-arch) (packaging/arch/proton-wine-low-latency), Steam's games at the top CPU and I/O weight | the newest proton-wine-low-latency-v* |
 | scx-lavd-gaming | [grenudi/low-latency-arch](https://github.com/grenudi/low-latency-arch) (packaging/arch/scx-lavd-gaming), scx_lavd in gaming mode as scx_loader's boot default | the newest scx-lavd-gaming-v* |
 | btrfs-dynamic-reclaim | [grenudi/system-settings-arch](https://github.com/grenudi/system-settings-arch) (packaging/arch/btrfs-dynamic-reclaim), btrfs's dynamic reclaim of data block groups on for every btrfs mounted at boot, one tmpfiles.d line | the newest btrfs-dynamic-reclaim-v* |
+| lpoco-lab-host | [linux-phone-oco/lab-tools](https://github.com/linux-phone-oco/lab-tools) (packaging/arch/lpoco-lab-host), the lab host's fixed part: the phone share unit and its helper; each lab's own values stay a local package | the newest lpoco-lab-host-v* |
 
 The page at https://grenudi.github.io/arch-repository/ lists the versions it serves now.
 

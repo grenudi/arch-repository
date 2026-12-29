@@ -83,3 +83,10 @@ release = "scx-lavd-gaming-v*"
 package = "btrfs-dynamic-reclaim"
 project = "grenudi/system-settings-arch"
 release = "btrfs-dynamic-reclaim-v*"
+
+# The lab host's fixed part (linux-phone-oco/lab-tools, packaging/arch/lpoco-lab-host): the phone share unit and its
+# helper. The lab's own values (serials, addresses, the polkit rule, the modules) stay a local package, never served.
+[[take]]
+package = "lpoco-lab-host"
+project = "linux-phone-oco/lab-tools"
+release = "lpoco-lab-host-v*"
